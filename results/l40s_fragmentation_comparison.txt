@@ -1,0 +1,10 @@
+
+L40S - 16 tokens
+Allocation records: 512
+Mean unused slots: 7.50
+Wasted-slot fraction: 6.20%
+
+L40S - 32 tokens
+Allocation records: 512
+Mean unused slots: 15.50
+Wasted-slot fraction: 12.02%

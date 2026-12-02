@@ -1,0 +1,39 @@
+--- a/kv_cache_manager.py
++++ b/kv_cache_manager.py
+@@ -594,6 +594,36 @@
+             num_tokens_main_model,
+             num_encoder_tokens,
+         )
++        # CS587: Record allocation-event KV-cache fragmentation.
++        import csv
++        import os
++        import time
++
++        frag_csv = os.environ.get("KV_FRAGMENTATION_CSV")
++        if frag_csv and len(self.kv_cache_config.kv_cache_groups) == 1:
++            block_size = (
++                self.kv_cache_config.kv_cache_groups[0]
++                .kv_cache_spec.block_size
++            )
++            allocated_blocks = len(
++                self.get_blocks(request.request_id).blocks[0]
++            )
++            allocated_slots = allocated_blocks * block_size
++            unused_slots = allocated_slots - num_tokens_need_slot
++
++            with open(frag_csv, "a", newline="") as f:
++                writer = csv.writer(f)
++                if f.tell() == 0:
++                    writer.writerow([
++                        "timestamp", "request_id", "block_size",
++                        "allocated_blocks", "scheduled_tokens",
++                        "allocated_slots", "unused_slots"
++                    ])
++                writer.writerow([
++                    time.time(), request.request_id, block_size,
++                    allocated_blocks, num_tokens_need_slot,
++                    allocated_slots, unused_slots
++                ])
+ 
+         # P/D: delay caching blocks if we have to recv from
+         # remote. Update state for locally cached blocks.

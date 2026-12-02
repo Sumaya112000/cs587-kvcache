@@ -1,0 +1,5 @@
+File: results/l40s_fragmentation_block16_run1.csv
+Total allocation records: 512
+Invalid records: 0
+Unique requests: 8
+Validation: PASSED

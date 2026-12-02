@@ -1,0 +1,14 @@
+# Python virtual environment
+.venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Original vLLM source backup
+instrumentation/kv_cache_manager_original.py
+
+# Local caches and temporary files
+.cache/
+*.log
+.env
