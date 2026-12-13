@@ -1,0 +1,10 @@
+
+File: results/fragmentation_block16_fixed_conc16_1510581.csv
+Allocation records: 9622
+Mean unused slots: 7.50
+Wasted-slot fraction: 1.37%
+
+File: results/fragmentation_block32_fixed_conc16_1510582.csv
+Allocation records: 9625
+Mean unused slots: 15.50
+Wasted-slot fraction: 2.80%

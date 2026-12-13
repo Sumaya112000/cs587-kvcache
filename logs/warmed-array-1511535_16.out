@@ -1,0 +1,62 @@
+Time-weighted fragmentation experiment
+Trial: 2
+Workload: mixed
+Block size: 32
+Concurrency: 8
+CS587 KV-cache environment loaded
+Project: /users/shoussini/cs587-kvcache
+Python: Python 3.12.13
+CUDA_HOME: /opt/spack/opt/spack/linux-icelake/cuda-12.9.0-rir3t44quppxkqmotgvfyvgarxgcydi2
+nvcc: Cuda compilation tools, release 12.9, V12.9.41
+GPU: NVIDIA L40S
+Job: 1511562
+Node: easley056
+GPU: NVIDIA L40S
+Block size: 32
+Concurrency: 8
+Output tokens: 64
+Workload: mixed
+Port: 51562
+Number of requests: 150
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347] 
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347]        █     █     █▄   ▄█
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347]  ▄▄ ▄█ █     █     █ ▀▄▀ █  version 0.31.0
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347]   █▄█▀ █     █     █     █  model   Qwen/Qwen2.5-1.5B-Instruct
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347]    ▀▀  ▀▀▀▀▀ ▀▀▀▀▀ ▀     ▀
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:347] 
+(APIServer pid=2644560) INFO 12-12 19:36:14 [api_utils.py:286] non-default args: {'model_tag': 'Qwen/Qwen2.5-1.5B-Instruct', 'port': 51562, 'model': 'Qwen/Qwen2.5-1.5B-Instruct', 'max_model_len': 4096, 'block_size': 32, 'gpu_memory_utilization': 0.75, 'enable_prefix_caching': False}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py", line 124, in <module>
+    main()
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/cli/main.py", line 118, in main
+    args.dispatch_function(args)
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/cli/serve.py", line 154, in cmd
+    uvloop.run(run_server(args))
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+    return __asyncio.run(
+           ^^^^^^^^^^^^^^
+  File "/users/shoussini/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/users/shoussini/.local/share/uv/python/cpython-3.12.13-linux-x86_64-gnu/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1515, in uvloop.loop.Loop.run_until_complete
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+    return await main
+           ^^^^^^^^^^
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 171, in run_server
+    listen_address, sock = setup_server(args, reuse_port=False)
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 175, in sync_wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/launcher.py", line 272, in setup_server
+    sock = create_server_socket(sock_addr, reuse_port=reuse_port)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/users/shoussini/cs587-kvcache/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/launcher.py", line 222, in create_server_socket
+    sock.bind(addr)
+OSError: [Errno 98] Address already in use
+vLLM server exited before becoming ready.

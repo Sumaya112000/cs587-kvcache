@@ -1,5 +1,5 @@
---- a/kv_cache_manager.py
-+++ b/kv_cache_manager.py
+--- a/vllm/v1/core/kv_cache_manager.py
++++ b/vllm/v1/core/kv_cache_manager.py
 @@ -594,6 +594,36 @@
              num_tokens_main_model,
              num_encoder_tokens,

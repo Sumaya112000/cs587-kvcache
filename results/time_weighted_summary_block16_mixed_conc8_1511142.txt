@@ -1,0 +1,9 @@
+
+File: results/time_snapshots_block16_mixed_conc8_1511142.csv
+Snapshots: 74
+Active snapshots: 71
+Validation errors: 0
+Validation: PASSED
+Active observation time: 3.661 seconds
+Time-weighted mean unused slots/request: 7.374
+Time-weighted wasted-slot fraction: 2.775%

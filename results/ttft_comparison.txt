@@ -1,0 +1,38 @@
+Performance: TTFT and request latency
+TTFT in milliseconds; request latency in seconds
+Three independent trials per configuration
+
+fixed, C8, block 16
+  Median TTFT: 50.88 ± 3.58 ms
+  P95 TTFT:    109.20 ± 8.64 ms
+  Median request latency: 0.431 ± 0.001 s
+fixed, C8, block 32
+  Median TTFT: 50.45 ± 6.05 ms
+  P95 TTFT:    116.64 ± 3.75 ms
+  Median request latency: 0.432 ± 0.004 s
+fixed, C16, block 16
+  Median TTFT: 88.67 ± 4.45 ms
+  P95 TTFT:    198.29 ± 17.70 ms
+  Median request latency: 0.491 ± 0.002 s
+fixed, C16, block 32
+  Median TTFT: 86.25 ± 8.93 ms
+  P95 TTFT:    192.95 ± 11.35 ms
+  Median request latency: 0.498 ± 0.015 s
+mixed, C8, block 16
+  Median TTFT: 22.17 ± 1.04 ms
+  P95 TTFT:    27.44 ± 0.61 ms
+  Median request latency: 0.386 ± 0.003 s
+mixed, C8, block 32
+  Median TTFT: 22.43 ± 0.31 ms
+  P95 TTFT:    28.06 ± 1.47 ms
+  Median request latency: 0.387 ± 0.001 s
+mixed, C16, block 16
+  Median TTFT: 30.57 ± 0.14 ms
+  P95 TTFT:    44.58 ± 1.40 ms
+  Median request latency: 0.398 ± 0.002 s
+mixed, C16, block 32
+  Median TTFT: 30.93 ± 0.29 ms
+  P95 TTFT:    41.44 ± 2.38 ms
+  Median request latency: 0.395 ± 0.002 s
+
+All 24 trials validated and analyzed.

@@ -1,0 +1,52 @@
+--- a/vllm/v1/core/sched/scheduler.py
++++ b/vllm/v1/core/sched/scheduler.py
+@@ -2362,6 +2362,49 @@
+                 engine_core_outputs[0] = eco = EngineCoreOutputs()
+             eco.scheduler_stats = stats
+ 
++
++        # CS587: Periodic active-request KV-cache snapshots.
++        import os
++        snapshot_file = os.environ.get("KV_TIME_SNAPSHOT_CSV")
++
++        if snapshot_file and len(self.kv_cache_manager.kv_cache_config.kv_cache_groups) == 1:
++            import csv
++            import time
++
++            now_ns = time.monotonic_ns()
++
++            if (
++                now_ns - getattr(self, "_cs587_last_snapshot_ns", 0) >= 50_000_000
++                or not self.running
++            ):
++                self._cs587_last_snapshot_ns = now_ns
++                block_size = self.kv_cache_manager.kv_cache_config.kv_cache_groups[0].kv_cache_spec.block_size
++
++                total_blocks = 0
++                total_tokens = 0
++
++                for request in self.running:
++                    blocks = self.kv_cache_manager.get_blocks(request.request_id)
++                    total_blocks += len(blocks.blocks[0])
++                    total_tokens += request.num_computed_tokens
++
++                allocated_slots = total_blocks * block_size
++                unused_slots = allocated_slots - total_tokens
++
++                with open(snapshot_file, "a", newline="") as f:
++                    writer = csv.writer(f)
++                    if f.tell() == 0:
++                        writer.writerow([
++                            "timestamp_ns", "active_requests", "block_size",
++                            "allocated_blocks", "computed_tokens",
++                            "allocated_slots", "unused_slots"
++                        ])
++                    writer.writerow([
++                        now_ns, len(self.running), block_size,
++                        total_blocks, total_tokens,
++                        allocated_slots, unused_slots
++                    ])
++
+         return engine_core_outputs
+ 
+     def _ec_transfer_pending(self, request: Request, num_computed_tokens: int) -> bool:

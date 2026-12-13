@@ -1,0 +1,234 @@
+
+File: results/time_snapshots_block16_fixed_conc16_1511183.csv
+Snapshots: 93
+Active snapshots: 87
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.761 seconds
+Time-weighted mean unused slots/request: 7.520
+Time-weighted wasted-slot fraction: 1.326%
+
+File: results/time_snapshots_block16_fixed_conc16_1511186.csv
+Snapshots: 95
+Active snapshots: 89
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.829 seconds
+Time-weighted mean unused slots/request: 7.538
+Time-weighted wasted-slot fraction: 1.320%
+
+File: results/time_snapshots_block16_fixed_conc16_1511190.csv
+Snapshots: 92
+Active snapshots: 86
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.748 seconds
+Time-weighted mean unused slots/request: 7.510
+Time-weighted wasted-slot fraction: 1.324%
+
+File: results/time_snapshots_block16_fixed_conc8_1511173.csv
+Snapshots: 158
+Active snapshots: 154
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.170 seconds
+Time-weighted mean unused slots/request: 7.460
+Time-weighted wasted-slot fraction: 1.332%
+
+File: results/time_snapshots_block16_fixed_conc8_1511174.csv
+Snapshots: 156
+Active snapshots: 152
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.122 seconds
+Time-weighted mean unused slots/request: 7.469
+Time-weighted wasted-slot fraction: 1.320%
+
+File: results/time_snapshots_block16_fixed_conc8_1511176.csv
+Snapshots: 156
+Active snapshots: 152
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.145 seconds
+Time-weighted mean unused slots/request: 7.636
+Time-weighted wasted-slot fraction: 1.362%
+
+File: results/time_snapshots_block16_mixed_conc16_1511210.csv
+Snapshots: 142
+Active snapshots: 139
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.304 seconds
+Time-weighted mean unused slots/request: 7.552
+Time-weighted wasted-slot fraction: 2.837%
+
+File: results/time_snapshots_block16_mixed_conc16_1511212.csv
+Snapshots: 143
+Active snapshots: 140
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.349 seconds
+Time-weighted mean unused slots/request: 7.542
+Time-weighted wasted-slot fraction: 2.831%
+
+File: results/time_snapshots_block16_mixed_conc16_1511213.csv
+Snapshots: 141
+Active snapshots: 138
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.293 seconds
+Time-weighted mean unused slots/request: 7.515
+Time-weighted wasted-slot fraction: 2.822%
+
+File: results/time_snapshots_block16_mixed_conc8_1511142.csv
+Snapshots: 74
+Active snapshots: 71
+Validation errors: 0
+Validation: PASSED
+Active observation time: 3.661 seconds
+Time-weighted mean unused slots/request: 7.374
+Time-weighted wasted-slot fraction: 2.775%
+
+File: results/time_snapshots_block16_mixed_conc8_1511195.csv
+Snapshots: 270
+Active snapshots: 267
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.621 seconds
+Time-weighted mean unused slots/request: 7.535
+Time-weighted wasted-slot fraction: 2.822%
+
+File: results/time_snapshots_block16_mixed_conc8_1511196.csv
+Snapshots: 270
+Active snapshots: 267
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.703 seconds
+Time-weighted mean unused slots/request: 7.469
+Time-weighted wasted-slot fraction: 2.790%
+
+File: results/time_snapshots_block16_mixed_conc8_1511197.csv
+Snapshots: 269
+Active snapshots: 266
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.628 seconds
+Time-weighted mean unused slots/request: 7.495
+Time-weighted wasted-slot fraction: 2.800%
+
+File: results/time_snapshots_block32_fixed_conc16_1511191.csv
+Snapshots: 94
+Active snapshots: 88
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.771 seconds
+Time-weighted mean unused slots/request: 15.640
+Time-weighted wasted-slot fraction: 2.708%
+
+File: results/time_snapshots_block32_fixed_conc16_1511192.csv
+Snapshots: 93
+Active snapshots: 87
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.770 seconds
+Time-weighted mean unused slots/request: 15.531
+Time-weighted wasted-slot fraction: 2.697%
+
+File: results/time_snapshots_block32_fixed_conc16_1511194.csv
+Snapshots: 93
+Active snapshots: 87
+Validation errors: 0
+Validation: PASSED
+Active observation time: 4.749 seconds
+Time-weighted mean unused slots/request: 15.540
+Time-weighted wasted-slot fraction: 2.695%
+
+File: results/time_snapshots_block32_fixed_conc8_1511178.csv
+Snapshots: 159
+Active snapshots: 155
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.168 seconds
+Time-weighted mean unused slots/request: 15.476
+Time-weighted wasted-slot fraction: 2.716%
+
+File: results/time_snapshots_block32_fixed_conc8_1511181.csv
+Snapshots: 158
+Active snapshots: 154
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.199 seconds
+Time-weighted mean unused slots/request: 15.582
+Time-weighted wasted-slot fraction: 2.731%
+
+File: results/time_snapshots_block32_fixed_conc8_1511182.csv
+Snapshots: 159
+Active snapshots: 155
+Validation errors: 0
+Validation: PASSED
+Active observation time: 8.235 seconds
+Time-weighted mean unused slots/request: 15.620
+Time-weighted wasted-slot fraction: 2.761%
+
+File: results/time_snapshots_block32_mixed_conc16_1511172.csv
+Snapshots: 142
+Active snapshots: 139
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.359 seconds
+Time-weighted mean unused slots/request: 15.387
+Time-weighted wasted-slot fraction: 5.595%
+
+File: results/time_snapshots_block32_mixed_conc16_1511215.csv
+Snapshots: 146
+Active snapshots: 143
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.398 seconds
+Time-weighted mean unused slots/request: 15.242
+Time-weighted wasted-slot fraction: 5.566%
+
+File: results/time_snapshots_block32_mixed_conc16_1511216.csv
+Snapshots: 142
+Active snapshots: 139
+Validation errors: 0
+Validation: PASSED
+Active observation time: 7.310 seconds
+Time-weighted mean unused slots/request: 15.542
+Time-weighted wasted-slot fraction: 5.665%
+
+File: results/time_snapshots_block32_mixed_conc8_1511165.csv
+Snapshots: 73
+Active snapshots: 70
+Validation errors: 0
+Validation: PASSED
+Active observation time: 3.610 seconds
+Time-weighted mean unused slots/request: 15.479
+Time-weighted wasted-slot fraction: 5.622%
+
+File: results/time_snapshots_block32_mixed_conc8_1511199.csv
+Snapshots: 269
+Active snapshots: 266
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.699 seconds
+Time-weighted mean unused slots/request: 15.517
+Time-weighted wasted-slot fraction: 5.637%
+
+File: results/time_snapshots_block32_mixed_conc8_1511202.csv
+Snapshots: 270
+Active snapshots: 267
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.608 seconds
+Time-weighted mean unused slots/request: 15.465
+Time-weighted wasted-slot fraction: 5.626%
+
+File: results/time_snapshots_block32_mixed_conc8_1511208.csv
+Snapshots: 270
+Active snapshots: 267
+Validation errors: 0
+Validation: PASSED
+Active observation time: 13.712 seconds
+Time-weighted mean unused slots/request: 15.492
+Time-weighted wasted-slot fraction: 5.631%

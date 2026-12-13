@@ -1,0 +1,4 @@
+Files checked: 24
+Allocation records checked: 329690
+Block-count mismatches: 0
+PASSED: All observed block counts match the fixed-block model.
